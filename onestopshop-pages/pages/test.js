@@ -1,0 +1,1 @@
+export default function Test() { return &lt;div>Test&lt;/div> }
